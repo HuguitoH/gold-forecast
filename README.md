@@ -5,7 +5,7 @@
 ![yfinance](https://img.shields.io/badge/yfinance-live-green)
 ![Plotly](https://img.shields.io/badge/Plotly-6.x-purple?logo=plotly&logoColor=white)
 ![CI](https://github.com/HuguitoH/gold-forecast/actions/workflows/ci.yml/badge.svg)
-[![Streamlit](https://img.shields.io/badge/Streamlit-Live-FF4B4B?logo=streamlit&logoColor=white)](https://gold-forecast.streamlit.app/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Live-FF4B4B?logo=streamlit&logoColor=white)](https://gold-forecast-ml.streamlit.app)
 
 Daily gold futures (GC=F) price forecasting using XGBoost walk-forward validation.
 Features derived directly from EDA findings — no absolute price levels, only
@@ -18,7 +18,7 @@ Train: 2015–2026 · Test: Feb–Mar 2026 · 40 days
 
 ## App
 
-Live at **[gold-forecast.streamlit.app](https://gold-forecast-ml.streamlit.app/)**
+Live at **[gold-forecast-ml.streamlit.app](https://gold-forecast-ml.streamlit.app/)**
 
 Four pages:
 

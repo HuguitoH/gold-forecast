@@ -1,0 +1,45 @@
+{
+  "ticker": "GC=F",
+  "train_start": "2015-01-01",
+  "test_start": "2026-02-01",
+  "test_end": "2026-03-31",
+  "n_train_days": 2785,
+  "n_test_days": 40,
+  "price_stats": {
+    "min": 1050.8,
+    "max": 5318.4,
+    "mean": 1837.23
+  },
+  "return_stats": {
+    "mean_daily_pct": 0.0527,
+    "vol_daily_pct": 1.0264,
+    "vol_annual_pct": 16.29,
+    "skewness": -0.588,
+    "kurtosis": 8.9362
+  },
+  "stationarity": {
+    "price_adf_pvalue": 0.999088,
+    "price_is_stationary": false,
+    "returns_adf_pvalue": 0.0,
+    "returns_are_stationary": true
+  },
+  "correlations": {
+    "DXY": -0.3782,
+    "Silver": 0.7717,
+    "TLT": 0.2118,
+    "SP500": 0.0339,
+    "VIX": 0.0278
+  },
+  "seasonality": {
+    "best_months": [
+      "Jan",
+      "Dec",
+      "Apr"
+    ],
+    "worst_months": [
+      "Sep",
+      "Nov"
+    ]
+  },
+  "acf_insight": "Log-returns are white noise \u2014 no significant autocorrelation beyond lag 28 (likely spurious). Regime features and macro context matter more than pure lags."
+}

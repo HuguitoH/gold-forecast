@@ -18,7 +18,7 @@ Train: 2015–2026 · Test: Feb–Mar 2026 · 40 days
 
 ## App
 
-Live at **[gold-forecast.streamlit.app](https://gold-forecast.streamlit.app/)**
+Live at **[gold-forecast.streamlit.app](https://gold-forecast-ml.streamlit.app/)**
 
 Four pages:
 
@@ -39,22 +39,22 @@ correlation with gold confirming EDA findings.
 
 ## Results
 
-| Model    | RMSE ($) | MAE ($) | MAPE (%) | R²   | Accuracy |
-|----------|----------|---------|----------|------|----------|
+| Model       | RMSE ($)   | MAE ($)   | MAPE (%) | R²       | Accuracy   |
+| ----------- | ---------- | --------- | -------- | -------- | ---------- |
 | **XGBoost** | **114.30** | **89.71** | **1.84** | **0.80** | **98.16%** |
-| LightGBM | 114.71   | 89.38   | 1.84     | 0.80 | 98.16%   |
+| LightGBM    | 114.71     | 89.38     | 1.84     | 0.80     | 98.16%     |
 
 XGBoost and LightGBM are statistically equivalent. XGBoost selected for
 production — better SHAP integration and ecosystem maturity.
 
 **Progression from baseline to production:**
 
-| Version                         | RMSE  | R²   |
-|---------------------------------|-------|------|
-| Baseline (price target, v1 features) | $158 | 0.63 |
-| Log-return target, v1 features  | $139  | 0.71 |
-| Opción A original (log-return)  | $129  | 0.74 |
-| **EDA-justified features (v2)** | **$114** | **0.80** |
+| Version                              | RMSE     | R²       |
+| ------------------------------------ | -------- | -------- |
+| Baseline (price target, v1 features) | $158     | 0.63     |
+| Log-return target, v1 features       | $139     | 0.71     |
+| Opción A original (log-return)       | $129     | 0.74     |
+| **EDA-justified features (v2)**      | **$114** | **0.80** |
 
 The $44 improvement from $158 to $114 comes entirely from feature quality —
 removing absolute price levels and using only EDA-justified normalised features.
@@ -139,6 +139,7 @@ and log-returns. A model trained on $1,500 gold must generalise to $5,000 gold.
 28 features, all EDA-justified.
 
 **SHAP top features:**
+
 1. `atr_rel` — realised volatility regime (dominant signal)
 2. `vol_realized_5d` — short-term volatility
 3. `ret_1d` — previous day's return
